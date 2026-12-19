@@ -17,8 +17,8 @@ To create a Java program print a program to find out two numbers are given or no
  ```
 /*
 Program to implement a User Defined Method using Java
-Developed by: Varsha G
-RegisterNumber: 212222230166
+Developed by: KESAV K M
+RegisterNumber: 212224110031
 */
 ```
 
