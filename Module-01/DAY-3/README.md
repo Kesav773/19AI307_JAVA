@@ -19,8 +19,8 @@ To develop a java Program to print the value if it is greater than 10 using clas
  ```
 /*
 Program to implement a class & objects using Java
-Developed by: Varsha G
-RegisterNumber:  212222230166
+Developed by: KESAV K M
+RegisterNumber:  212224110031
 */
 ```
 
