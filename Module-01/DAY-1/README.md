@@ -16,8 +16,8 @@ To create a main() for the class named 'Test' to access class 'date' and display
  ```
 /*
 Program to implement a class & objects using Java
-Developed by: v.sreeja
-RegisterNumber:  212222230169
+Developed by: K.M.Kesav
+RegisterNumber:  21222224110031
 */
 ```
 
