@@ -19,8 +19,8 @@ To write a Java program of a class named 'Student' with String variable 'name' a
  ```
 /*
 Program to implement a Static Variable using Java
-Developed by: Varsha G
-RegisterNumber:  212222230166
+Developed by: KESAV K M
+RegisterNumber:  212224110031
 */
 ```
 
